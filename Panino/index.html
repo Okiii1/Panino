@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Restaurant Panino</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="normalstyle.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="logo">
+    <img src="img/logo.jpg" alt="Logo e lokalit" />
+  </div>
+  <div class="contact-info">
+    <p><strong>📞</strong> <a href="tel:+38346919292">+383 46 91 92 92</a></p>
+    <p><strong>📍</strong>
+      <a href="https://www.google.com/maps?q=Panino+Gluten+Free,+Partner+Dervisholli,+Rruga+B,+Pristina"
+         target="_blank" rel="noopener noreferrer">Restaurant Panino & Gluten Free</a>
+    </p>
+  </div>
+  <div class="description">
+    <p>Panino Gluten Free është restoranti i parë dhe më i njohur gluten-free në Prishtinë, i drejtuar nga një pronar me celiac. Ai ofron një menu të plotë: pizza artizanale, pasta, sanduiçe dhe ëmbëlsira — të gjitha me kujdes maksimal për siguri ndaj glutenit. Me një atmosferë të ngrohtë dhe staf të kujdesshëm, është një vend ideal për celiakë dhe për secilin që kërkon cilësi e shije pa kompromise.</p>
+  </div>
+</div>
+
+
+<div class="language-switch">
+  <a href="index.html" class="active">Shqip</a>
+  <a href="indexanglisht.html">English</a>
+</div>
+
+
+<div class="menu-toggle">
+  <button class="active">Menu Normale</button>
+  <a href="gluten.html"><button>Menu Gluten Free</button></a>
+</div>
+
+<div class="category-buttons">
+  <button onclick="toggleCategory('mengjesi')">Mëngjesi</button>
+  <button onclick="toggleCategory('sallatat')"> Sallatat</button>
+  <button onclick="toggleCategory('samun')"> Samun</button>
+  <button onclick="toggleCategory('sandwich')"> Sandwich</button>
+  <button onclick="toggleCategory('hamburger')"> Hamburger</button>
+  <button onclick="toggleCategory('risoto')"> Risotto</button>
+  <button onclick="toggleCategory('specialitet')"> Specialitete Amerikane</button>
+  <button onclick="toggleCategory('grill')"> Grill</button>
+  <button onclick="toggleCategory('filepule')"> File Pule</button>
+  <button onclick="toggleCategory('pasta')"> Pasta</button>
+  <button onclick="toggleCategory('pizza')"> Pizza</button>
+  <button onclick="toggleCategory('ngrohta')"> Pije të Ngrohta</button>
+  <button onclick="toggleCategory('freskuse')"> Pije Freskuese</button>
+</div>
+
+<div class="menu normal-menu">
+  <div id="mengjesi" class="category-section">
+<img src="img/mengjesi.jpg" alt="Foto e mëngjesit" class="menu-image" />
+    <h1>Mëngjesi</h1>
+    <ul>
+      <li><span>Supa Ditore</span> <span class="price">2.00€</span></li>
+      <li><span>Llokuma</span> <span class="price">3.00€</span></li>
+      <li><span>Omlet me Djath</span> <span class="price">3.00€</span></li>
+      <li><span>Omlet me Suxhuk</span> <span class="price">3.50€</span></li>
+      <li><span>Omlet me Përshutë</span> <span class="price">3.50€</span></li>
+      <li><span>Speca me Ajkë</span> <span class="price">3.50€</span></li>
+      <li><span>Omlet Mix</span> <span class="price">4.00€</span></li>
+      <li><span>Omlet Panino</span> <span class="price">4.50€</span></li>
+    </ul>
+      <p class="extra"><span class="note">(Produkte ekstra 0.50 - 1.00€)</span></p>
+  </div>
+
+  <div id="sallatat" class="category-section">
+    <img src="img/sallat.jpg" alt="Foto e mëngjesit" class="menu-image" />
+    <h1>Sallatat</h1>
+    <ul>
+      <li><span>Sallatë Shope</span> <span class="price">3.00€</span></li>
+      <li><span>Sallatë Greke</span> <span class="price">3.00€</span></li>
+      <li><span>Sallatë Mikes</span> <span class="price">3.00€</span></li>
+      <li><span>Sallatë Pule</span> <span class="price">4.00€</span></li>
+      <li><span>Sallatë Tuna</span> <span class="price">4.00€</span></li>
+      <li><span>Sallatë Panino</span> <span class="price">5.00€</span></li>
+    </ul>
+      <p class="extra"><span class="note">(Produkte ekstra 0.50 - 1.00€)</span></p>
+  </div>
+
+
+<div id="samun" class="category-section">
+    <img src="img/samun.jpg" alt="Foto e mëngjesit" class="menu-image" />
+    <h1>Samun</h1>
+    <ul>
+      <li><span>Samun me Suxhuk</span> <span class="price">3.50€</span></li>
+      <li><span>Samun me Përshutë</span> <span class="price">3.50€</span></li>
+      <li><span>Samun me Pulë</span> <span class="price">3.50€</span></li>
+      <li><span>Samun Tuna</span> <span class="price">3.50€</span></li>
+      <li><span>Samun Mikes</span> <span class="price">4.00€</span></li>
+    </ul>
+      <p class="extra"><span class="note">(Produkte ekstra 0.50 - 1.00€)</span></p>
+  </div>
+
+  <div id="sandwich" class="category-section">
+    <img src="img/sandwich.jpg" alt="Foto e mëngjesit" class="menu-image" />
+    <h1>Sandwich</h1>
+    <ul>
+      <li><span>Sandwich Përshutë</span> <span class="price">3.00€</span></li>
+      <li><span>Sandwich Pulë</span> <span class="price">3.00€</span></li>
+      <li><span>Sandwich Tuna</span> <span class="price">3.00€</span></li>
+      <li><span>Sandwich Burger</span> <span class="price">3.00€</span></li>
+      <li><span>Sandwich Mix</span> <span class="price">3.50€</span></li>
+      <li><span>Sandwich Panino me Pomfrit</span> <span class="price">3.50€</span></li>
+      <li><span>Sandwich Pule Amerikan</span> <span class="price">3.50€</span></li>
+      <li><span>Sandwich Vici Amerikan</span> <span class="price">4.00€</span></li>
+    </ul>
+   <p class="extra"><span class="note">(Produkte ekstra 0.50 - 1.00€)</span></p>
+ </div>
+
+ <div id="hamburger" class="category-section">
+    <img src="img/hamburger.jpg" alt="Foto e mëngjesit" class="menu-image" />
+    <h1>Hamburger</h1>
+    <ul>
+      <li><span>Hamburger Classic</span> <span class="price">2.50€</span></li>
+      <li><span>Hamburger Panino me Pomfrit</span> <span class="price">3.00€</span></li>
+      <li><span>Chicken Burger Panino me Pomfrit</span> <span class="price">3.50€</span></li>
+      <li><span>Cheese Burger Panino me Pomfrit</span> <span class="price">4.00€</span></li>
+      <li><span>Pomfrit</span> <span class="price">2.00€</span></li>
+      <li><span>Pomfrit me Djath</span> <span class="price">2.50€</span></li>
+    </ul>
+   <p class="extra"><span class="note">(Produkte ekstra 0.50 - 1.00€)</span></p>
+ </div>
+
+
+   <div id="risoto" class="category-section">
+    <img src="img/risotto.jpg" alt="Foto e mëngjesit" class="menu-image" />
+    <h1>Risoto</h1>
+    <ul>
+      <li><span>Risoto Vegjetarian</span> <span class="price">4.00€</span></li>
+      <li><span>Risoto Pule</span> <span class="price">5.00€</span></li>
+      <li><span>Risoto Vici</span> <span class="price">6.00€</span></li>
+    </ul>
+   <p class="extra"><span class="note">(Produkte ekstra 0.50 - 1.00€)</span></p>
+ </div>
+
+  <div id="specialitet" class="category-section">
+    <img src="img/specialitetamerikan.jpg" alt="Foto e mëngjesit" class="menu-image" />
+    <h1>Specialitete Amerikane</h1>
+    <ul>
+      <li><span>Pjatë Amerikane Pule me Orzi ose me Pomfrit</span> <span class="price">5.00€</span></li>
+      <li><span>Pjatë Amerikane Vici me Orzi ose me Pomfrit</span> <span class="price">6.00€</span></li>
+    </ul>
+   <p class="extra"><span class="note">(Produkte ekstra 0.50 - 1.00€)</span></p>
+ </div>
+
+ <div id="grill" class="category-section">
+    <img src="img/grill.jpg" alt="Foto e mëngjesit" class="menu-image" />
+    <h1>Grill</h1>
+    <ul>
+      <li><span>Suxhuk Shtëpie</span> <span class="price">4.00€</span></li>
+      <li><span>Qofte në Tavë</span> <span class="price">4.00€</span></li>
+      <li><span>Pleskavicë e mbushur me Oriz ose me Pomfrit</span> <span class="price">4.00€</span></li>
+      <li><span>Tavë Pule</span> <span class="price">5.00€</span></li>
+      <li><span>Tavë Vici</span> <span class="price">7.00€</span></li>
+      <li><span>Mish Vici me Oriz ose Pomfrit dhe Sos Këpurdhash</span> <span class="price">7.00€</span></li>
+      <li><span>Kombinim Mishërash me Sos Këpurdhash me Oriz ose Pomfrit <br>(File Pule, Pleskavicë, Mish Vici)</span> <span class="price">7.50€</span></li>
+    </ul>
+    <p class="extra"><span class="note">(Produkte ekstra 0.50 - 1.00€)</span></p>
+</div>
+
+   <div id="filepule" class="category-section">
+    <img src="img/filetopule.jpg" alt="Foto e mëngjesit" class="menu-image" />
+    <h1>File Pule</h1>
+    <ul>
+      <li><span>File Pule me Sos Këpurdhash me Oriz ose Pomfrit</span> <span class="price">5.00€</span></li>
+      <li><span>File Pule me Sos Këpurdhash me Sallatë me Oriz ose Pomfrit</span> <span class="price">5.50€</span></li>
+      <li><span>File Pule Meksikane me Oriz ose Pomfrit</span> <span class="price">5.00€</span></li>
+      <li><span>File Pule Meksikane me Sallatë me Oriz ose Pomfrit</span> <span class="price">5.50€</span></li>
+      <li><span>File Pule prezlle + Pomfrit</span> <span class="price">6.00€</span></li>
+     </ul>
+    <p class="extra"><span class="note">(Produkte ekstra 0.50 - 1.00€)</span></p>
+</div>
+
+   <div id="pasta" class="category-section">
+    <img src="img/pasta.jpg" alt="Foto e mëngjesit" class="menu-image" />
+    <h1>Pasta</h1>
+    <ul>
+      <li><span>Pasta Arrabiata</span> <span class="price">4.00€</span></li>
+      <li><span>Pasta Napoletana</span> <span class="price">4.00€</span></li>
+      <li><span>Pasta Carbonara</span> <span class="price">4.00€</span></li>
+      <li><span>Pasta Mamma Rosa</span> <span class="price">5.00€</span></li>
+      <li><span>Pasta Bolonese</span> <span class="price">4.50€</span></li>
+      <li><span>Pasta Alforno</span> <span class="price">6.00€</span></li>
+     </ul>
+    <p class="extra"><span class="note">(Produkte ekstra 0.50 - 1.00€)</span></p>
+</div>
+
+<div id="pizza" class="category-section">
+  <img src="img/pizza.jpg" alt="Foto e picës" class="menu-image" />
+  <h1>Pizza</h1>
+  <ul class="pizza-list">
+    <li>
+      <span>Margarita</span><br>
+      <span class="price">S: 3.00€ | M: 4.00€ | L: 5.00€</span>
+    </li>
+    <li>
+      <span>Përshutë</span><br>
+      <span class="price">S: 3.00€ | M: 4.50€ | L: 6.50€</span>
+    </li>
+    <li>
+      <span>Panino</span><br>
+      <span class="price">S: 3.00€ | M: 4.50€ | L: 6.50€</span>
+    </li>
+    <li>
+      <span>Meksikane</span><br>
+      <span class="price">S: 3.00€ | M: 4.50€ | L: 6.50€</span>
+    </li>
+    <li>
+      <span>Tuna</span><br>
+      <span class="price">S: 3.00€ | M: 4.50€ | L: 6.50€</span>
+    </li>
+      <li>
+      <span>Vegjetariane</span><br>
+      <span class="price">S: 3.00€ | M: 4.50€ | L: 6.50€</span>
+    </li>  
+    <li>
+      <span>4 Djathërat</span><br>
+      <span class="price">S: 3.00€ | M: 4.50€ | L: 6.50€</span>
+    </li>  
+    <li>
+      <span>4 Stinët</span><br>
+      <span class="price">S: 3.50€ | M: 5.00€ | L: 7.00€</span>
+    </li>
+      <li>
+      <span>Fungi</span><br>
+      <span class="price">S: 3.00€ | M: 4.50€ | L: 6.50€</span>
+    </li>
+    <li><span>Pizza Familjare (50cm)</span> <span class="price">15.00€</span></li>
+  </ul>
+    <p class="extra"><span class="note">(Produkte ekstra 0.50 - 1.00€)</span></p>
+
+</div>
+
+
+ <div id="ngrohta" class="category-section">
+    <h1>Pije të Ngrohta</h1>
+    <ul>
+      <li><span>Espresso</span> <span class="price">1.00€</span></li>
+      <li><span>Makiato e Vogël</span> <span class="price">1.00€</span></li>
+      <li><span>Makiato e Madhe</span> <span class="price">1.00€</span></li>
+      <li><span>Pa Plumb</span> <span class="price">1.00€</span></li>
+      <li><span>Nesscafe Classic</span> <span class="price">1.00€</span></li>
+      <li><span>Nesscafe Vanila</span> <span class="price">1.00€</span></li>
+      <li><span>Bambi</span> <span class="price">1.00€</span></li>
+      <li><span>Caj Filter</span> <span class="price">1.00€</span></li>
+      <li><span>Caffe Late</span> <span class="price">1.50€</span></li>
+     </ul>
+  </div>
+
+   <div id="freskuse" class="category-section">
+    <h1>Pije Freskuese</h1>
+    <ul>
+      <li><span>Coca Cola</span> <span class="price">1.50€</span></li>
+      <li><span>Fanta Orange</span> <span class="price">1.50€</span></li>
+      <li><span>Fanta Exotic</span> <span class="price">1.50€</span></li>
+      <li><span>Schweppes</span> <span class="price">1.50€</span></li>
+      <li><span>Sprite</span> <span class="price">1.50€</span></li>
+      <li><span>Ice Tea</span> <span class="price">1.50€</span></li>
+      <li><span>Red Bull</span> <span class="price">2.50€</span></li>
+      <li><span>Lëngje Frutash</span> <span class="price">1.50€</span></li>
+      <li><span>Limonad</span> <span class="price">1.50€</span></li>
+      <li><span>Ice Caffe</span> <span class="price">1.50€</span></li>
+      <li><span>Ujë Natyral</span> <span class="price">1.00€</span></li>
+      <li><span>Ujë Mineral</span> <span class="price">1.20€</span></li>
+     </ul>
+  </div>
+
+
+</div>
+<script>
+    function toggleCategory(category) {
+      const allSections = document.querySelectorAll('.category-section');
+      const allButtons = document.querySelectorAll('.category-buttons button');
+
+      allSections.forEach(section => {
+        section.style.display = section.id === category ? 'block' : 'none';
+      });
+
+      allButtons.forEach(btn => {
+        btn.classList.remove('active');
+        if (btn.getAttribute('onclick').includes(category)) {
+          btn.classList.add('active');
+        }
+      });
+    }
+
+    window.onload = function () {
+      toggleCategory('mengjesi');
+    };
+  </script>
+<script src="script.js"></script>
+
+</body>
+</html>

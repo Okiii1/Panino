@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Restaurant Panino - Gluten Free Menu</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="gluten.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body class="gluten-bg">
+
+  <div class="top-bar">
+  <div class="logo">
+    <img src="img/logo.jpg" alt="Logo of the venue" />
+  </div>
+  <div class="contact-info">
+    <p><strong>📞</strong> <a href="tel:+38346919292">+383 46 91 92 92</a></p>
+    <p><strong>📍</strong>
+      <a href="https://www.google.com/maps?q=Panino+Gluten+Free,+Partner+Dervisholli,+Rruga+B,+Pristina"
+         target="_blank" rel="noopener noreferrer">Restaurant Panino & Gluten Free</a>
+    </p>
+  </div>
+  <div class="description">
+    <p>Panino Gluten Free is the first and most well-known gluten-free restaurant in Pristina, run by an owner with celiac disease. It offers a full menu: artisanal pizzas, pasta, sandwiches, and desserts — all prepared with utmost care for gluten safety. With a warm atmosphere and attentive staff, it is an ideal place for celiacs and anyone seeking uncompromising quality and taste.</p>
+  </div>
+</div>
+
+
+  <div class="language-switch">
+    <a href="gluten.html">Shqip</a>
+    <a href="glutenanglisht.html" class="active">English</a>
+  </div>
+
+  <div class="menu-toggle">
+    <a href="indexanglisht.html"><button>Normal Menu</button></a>
+    <button class="active">Gluten Free Menu</button>
+  </div>
+
+  <!-- Buttons for categories -->
+ <div class="category-buttons">
+  <button class="active" onclick="toggleCategory('hamburgerg')">Hamburger</button>
+  <button onclick="toggleCategory('samung')">Samun</button>
+  <button onclick="toggleCategory('pizzag')">Pizza</button>
+  <button onclick="toggleCategory('sandwichg')">Sandwich</button>
+  <button onclick="toggleCategory('pastag')">Pasta</button>
+  <button onclick="toggleCategory('piteburek')">Pies & Burek</button>
+  <button onclick="toggleCategory('embelsira')">Desserts</button>
+  <button onclick="toggleCategory('ngrohta')">Hot Drinks</button>
+  <button onclick="toggleCategory('freskuse')">Cold Drinks</button>
+</div>
+
+
+  <div class="menu gluten-free-menu">
+    <div id="hamburgerg" class="category-section" display="active">
+  <img src="img/hamburgergluten.jpg" alt="Photo of burger" class="menu-image" />
+  <h1>Hamburger (Gluten-Free)</h1>
+  <ul>
+    <li><span>Chicken Burger</span> <span class="price">4.00€</span></li>
+    <li><span>Beef Burger</span> <span class="price">5.00€</span></li>
+    <li><span>Chicken Doner</span> <span class="price">3.50€</span></li>
+  </ul>
+<p class="extra"><span class="note">(Extra items 0.50 – 1.00€)</span></p>
+</div>
+
+<div id="samung" class="category-section" style="display:none;">
+  <img src="img/samungluten.jpg" alt="Photo of Samun" class="menu-image" />
+  <h1>Samun (Gluten-Free)</h1>
+  <ul>
+    <li><span>Samun with Ham</span> <span class="price">5.00€</span></li>
+    <li><span>Samun with Chicken</span> <span class="price">5.00€</span></li>
+    <li><span>Samun with Tuna</span> <span class="price">5.00€</span></li>
+  </ul>
+<p class="extra"><span class="note">(Extra items 0.50 – 1.00€)</span></p>
+</div>
+
+<div id="pizzag" class="category-section">
+  <img src="img/pizzagluten.jpg" alt="Photo of gluten-free pizza" class="menu-image" />
+  <h1>Pizza (Gluten-Free)</h1>
+  <ul class="pizza-list">
+    <li>
+      <span>Margherita</span><br>
+      <span class="price">S: 3.50€ | M: 5.00€</span>
+    </li>
+    <li>
+      <span>Ham</span><br>
+      <span class="price">S: 4.00€ | M: 6.50€</span>
+    </li>
+    <li>
+      <span>Tuna</span><br>
+      <span class="price">S: 4.00€ | M: 6.50€</span>
+    </li>
+    <li>
+      <span>Panino</span><br>
+      <span class="price">S: 4.00€ | M: 6.50€</span>
+    </li>
+    <li>
+      <span>Four Seasons</span><br>
+      <span class="price">S: 5.00€ | M: 7.00€</span>
+    </li> 
+    <li>
+      <span>Four Cheese</span><br>
+      <span class="price">S: 4.00€ | M: 6.50€</span>
+    </li>  
+  </ul>
+<p class="extra"><span class="note">(Extra items 0.50 – 1.00€)</span></p>
+</div>
+
+<div id="sandwichg" class="category-section">
+  <img src="img/sandwichgluten.jpg" alt="Photo of sandwich" class="menu-image" />
+  <h1>Sandwiches (Gluten-Free)</h1>
+  <ul>
+    <li><span>Ham Sandwich</span> <span class="price">5.00€</span></li>
+    <li><span>Chicken Sandwich</span> <span class="price">5.00€</span></li>
+    <li><span>Tuna Sandwich</span> <span class="price">5.00€</span></li>
+    <li><span>Vegetarian Sandwich</span> <span class="price">5.00€</span></li>
+    <li><span>Philly Cheese Steak Sandwich</span> <span class="price">6.00€</span></li>
+    <li><span>Chicken Cheese Breast Sandwich</span> <span class="price">6.00€</span></li>
+  </ul>
+<p class="extra"><span class="note">(Extra items 0.50 – 1.00€)</span></p>
+</div>
+
+<div id="pastag" class="category-section">
+  <img src="img/pastagluten.jpg" alt="Photo of gluten-free pasta" class="menu-image" />
+  <h1>Pasta (Gluten-Free)</h1>
+  <ul>
+    <li><span>Arrabiata Pasta</span> <span class="price">6.00€</span></li>
+    <li><span>Carbonara Pasta</span> <span class="price">6.00€</span></li>
+    <li><span>Mamma Rosa Pasta</span> <span class="price">6.00€</span></li>
+    <li><span>Bolognese Pasta</span> <span class="price">6.00€</span></li>
+  </ul>
+<p class="extra"><span class="note">(Extra items 0.50 – 1.00€)</span></p>
+</div>
+
+<div id="piteburek" class="category-section">
+  <img src="img/byrekgluten.jpg" alt="Photo of gluten-free pie and burek" class="menu-image" />
+  <h1>Pies & Burek (Gluten-Free)</h1>
+  <ul>
+    <li><span>Llokuma (Fried Dough)</span> <span class="price">4.00€</span></li>
+    <li><span>Cheese Burek</span> <span class="price">4.00€</span></li>
+    <li><span>Spinach Burek</span> <span class="price">5.00€</span></li>
+    <li><span>Meat Burek</span> <span class="price">6.00€</span></li>
+    <li><span>Cheese Pie</span> <span class="price">13.00€</span></li>
+    <li><span>Spinach Pie</span> <span class="price">14.00€</span></li>
+    <li><span>Meat Pie</span> <span class="price">15.00€</span></li>
+    <li><span>Traditional Layered Pie “Fli” (Pre-order)</span> <span class="price">20.00€</span></li>
+  </ul>
+<p class="extra"><span class="note">(Extra items 0.50 – 1.00€)</span></p>
+</div>
+
+<div id="embelsira" class="category-section">
+  <img src="img/embelsiragluten.jpg" alt="Photo of dessert" class="menu-image" />
+  <h1>Desserts (Gluten-Free)</h1>
+  <ul>
+    <li><span>Raffaello with Coconut</span> <span class="price">1.00€</span></li>
+    <li><span>Dessert – Cake Slice</span> <span class="price">2.50€</span></li>
+    <li><span>Trileçe (Milk Cake)</span> <span class="price">2.00€</span></li>
+    <li><span>Doughnuts</span> <span class="price">1.50€</span></li>
+    <li><span>Apple Cake</span> <span class="price">15.00€</span></li>
+    <li><span>Chocolate Cake</span> <span class="price">15.00€</span></li>
+    <li><span>Custom-Order <br> Cake</span> <span class="price">30.00€ / 25.00€ / 20.00€</span></li>
+    <li><span>Baklava with Walnuts</span> <span class="price">50.00€</span></li>
+    <li><span>Baklava with Pistachios</span> <span class="price">60.00€</span></li>
+  </ul>
+<p class="extra"><span class="note">(Extra items 0.50 – 1.00€)</span></p>
+</div>
+
+
+
+    <div id="ngrohta" class="category-section">
+  <h1>Hot Drinks</h1>
+  <ul>
+    <li><span>Espresso</span> <span class="price">1.00€</span></li>
+    <li><span>Small Macchiato</span> <span class="price">1.00€</span></li>
+    <li><span>Large Macchiato</span> <span class="price">1.00€</span></li>
+    <li><span>Pa Plumb</span> <span class="price">1.00€</span></li>
+    <li><span>Nescafe Classic</span> <span class="price">1.00€</span></li>
+    <li><span>Nescafe Vanilla</span> <span class="price">1.00€</span></li>
+    <li><span>Bambi</span> <span class="price">1.00€</span></li>
+    <li><span>Filter Tea</span> <span class="price">1.00€</span></li>
+    <li><span>Caffe Latte</span> <span class="price">1.50€</span></li>
+  </ul>
+</div>
+
+<div id="freskuse" class="category-section">
+  <h1>Cold Drinks</h1>
+  <ul>
+    <li><span>Coca Cola</span> <span class="price">1.50€</span></li>
+    <li><span>Fanta Orange</span> <span class="price">1.50€</span></li>
+    <li><span>Fanta Exotic</span> <span class="price">1.50€</span></li>
+    <li><span>Schweppes</span> <span class="price">1.50€</span></li>
+    <li><span>Sprite</span> <span class="price">1.50€</span></li>
+    <li><span>Ice Tea</span> <span class="price">1.50€</span></li>
+    <li><span>Red Bull</span> <span class="price">2.50€</span></li>
+    <li><span>Fruit Juices</span> <span class="price">1.50€</span></li>
+    <li><span>Lemonade</span> <span class="price">1.50€</span></li>
+    <li><span>Iced Coffee</span> <span class="price">1.50€</span></li>
+    <li><span>Natural Water</span> <span class="price">1.00€</span></li>
+    <li><span>Mineral Water</span> <span class="price">1.20€</span></li>
+  </ul>
+</div>
+
+  </div>
+
+  <script>
+    function toggleCategory(category) {
+      const allSections = document.querySelectorAll('.category-section');
+      const allButtons = document.querySelectorAll('.category-buttons button');
+
+      allSections.forEach(section => {
+        section.style.display = section.id === category ? 'block' : 'none';
+      });
+
+      allButtons.forEach(btn => {
+        btn.classList.remove('active');
+        if (btn.getAttribute('onclick').includes(category)) {
+          btn.classList.add('active');
+        }
+      });
+    }
+
+    window.onload = function () {
+      toggleCategory('hamburgerg');
+    };
+  </script>
+
+</body>
+</html>

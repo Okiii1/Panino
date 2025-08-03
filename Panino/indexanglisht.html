@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Restaurant Panino - Normal Menu</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="normalstyle.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="logo">
+    <img src="img/logo.jpg" alt="Logo of the venue" />
+  </div>
+  <div class="contact-info">
+    <p><strong>📞</strong> <a href="tel:+38346919292">+383 46 91 92 92</a></p>
+    <p><strong>📍</strong>
+      <a href="https://www.google.com/maps?q=Panino+Gluten+Free,+Partner+Dervisholli,+Rruga+B,+Pristina"
+         target="_blank" rel="noopener noreferrer">Restaurant Panino & Gluten Free</a>
+    </p>
+  </div>
+  <div class="description">
+    <p>Panino Gluten Free is the first and most well-known gluten-free restaurant in Pristina, run by an owner with celiac disease. It offers a full menu: artisanal pizzas, pasta, sandwiches, and desserts — all prepared with utmost care for gluten safety. With a warm atmosphere and attentive staff, it is an ideal place for celiacs and anyone seeking uncompromising quality and taste.</p>
+  </div>
+</div>
+
+
+  <div class="language-switch">
+    <a href="index.html">Shqip</a>
+    <a href="indexanglisht.html" class="active">English</a>
+  </div>
+
+  <div class="menu-toggle">
+    <button class="active">Normal Menu</button>
+    <a href="glutenanglisht.html"><button>Gluten Free Menu</button></a>
+  </div>
+
+  <!-- Buttons for categories -->
+ <div class="category-buttons">
+  <button onclick="toggleCategory('mengjesi')">Breakfast</button>
+  <button onclick="toggleCategory('sallatat')">Salads</button>
+  <button onclick="toggleCategory('samun')">Samun</button>
+  <button onclick="toggleCategory('sandwich')">Sandwich</button>
+  <button onclick="toggleCategory('hamburger')">Hamburger</button>
+  <button onclick="toggleCategory('risoto')">Risotto</button>
+  <button onclick="toggleCategory('specialitet')">American Specialties</button>
+  <button onclick="toggleCategory('grill')">Grill</button>
+  <button onclick="toggleCategory('filepule')">Chicken Fillet</button>
+  <button onclick="toggleCategory('pasta')">Pasta</button>
+  <button onclick="toggleCategory('pizza')">Pizza</button>
+  <button onclick="toggleCategory('ngrohta')">Hot Drinks</button>
+  <button onclick="toggleCategory('freskuse')">Cold Drinks</button>
+</div>
+
+
+  <div class="menu normal-menu">
+    <!-- Breakfast -->
+  <div id="mengjesi" class="category-section">
+<img src="img/mengjesi.jpg" alt="Foto e mëngjesit" class="menu-image" style="display: block;" />
+     <h1>Breakfast</h1>
+<ul>
+  <li><span>Daily Soup</span> <span class="price">2.00€</span></li>
+  <li><span>Llokuma (Fried Dough)</span> <span class="price">3.00€</span></li>
+  <li><span>Omelet with Cheese</span> <span class="price">3.00€</span></li>
+  <li><span>Omelet with Sujuk</span> <span class="price">3.50€</span></li>
+  <li><span>Omelet with Ham</span> <span class="price">3.50€</span></li>
+  <li><span>Peppers with Cream</span> <span class="price">3.50€</span></li>
+  <li><span>Mixed Omelet</span> <span class="price">4.00€</span></li>
+  <li><span>Panino Omelet</span> <span class="price">4.50€</span></li>
+</ul>
+<p class="extra"><span class="note">(Extra items 0.50 – 1.00€)</span></p>
+</div>
+    <!-- Salads -->
+  <div id="sallatat" class="category-section">
+    <img src="img/sallat.jpg" alt="Foto e mëngjesit" class="menu-image" />
+     <h1>Salads</h1>
+<ul>
+  <li><span>Shop Salad</span> <span class="price">3.00€</span></li>
+  <li><span>Greek Salad</span> <span class="price">3.00€</span></li>
+  <li><span>Mikes Salad</span> <span class="price">3.00€</span></li>
+  <li><span>Chicken Salad</span> <span class="price">4.00€</span></li>
+  <li><span>Tuna Salad</span> <span class="price">4.00€</span></li>
+  <li><span>Panino Salad</span> <span class="price">5.00€</span></li>
+</ul>
+<p class="extra"><span class="note">(Extra items 0.50 – 1.00€)</span></p>
+</div>
+
+
+<div id="samun" class="category-section">
+  <img src="img/samun.jpg" alt="Breakfast photo" class="menu-image" />
+  <h1>Samun</h1>
+  <ul>
+    <li><span>Samun with Sujuk</span> <span class="price">3.50€</span></li>
+    <li><span>Samun with Ham</span> <span class="price">3.50€</span></li>
+    <li><span>Samun with Chicken</span> <span class="price">3.50€</span></li>
+    <li><span>Samun with Tuna</span> <span class="price">3.50€</span></li>
+    <li><span>Mixed Samun</span> <span class="price">4.00€</span></li>
+  </ul>
+<p class="extra"><span class="note">(Extra items 0.50 – 1.00€)</span></p>
+</div>
+
+<div id="sandwich" class="category-section">
+  <img src="img/sandwich.jpg" alt="Breakfast photo" class="menu-image" />
+  <h1>Sandwich</h1>
+  <ul>
+    <li><span>Ham Sandwich</span> <span class="price">3.00€</span></li>
+    <li><span>Chicken Sandwich</span> <span class="price">3.00€</span></li>
+    <li><span>Tuna Sandwich</span> <span class="price">3.00€</span></li>
+    <li><span>Burger Sandwich</span> <span class="price">3.00€</span></li>
+    <li><span>Mixed Sandwich</span> <span class="price">3.50€</span></li>
+    <li><span>Panino Sandwich with Fries</span> <span class="price">3.50€</span></li>
+    <li><span>American Chicken Sandwich</span> <span class="price">3.50€</span></li>
+    <li><span>American Beef Sandwich</span> <span class="price">4.00€</span></li>
+  </ul>
+<p class="extra"><span class="note">(Extra items 0.50 – 1.00€)</span></p>
+</div>
+
+<div id="hamburger" class="category-section">
+  <img src="img/hamburger.jpg" alt="Breakfast photo" class="menu-image" />
+  <h1>Hamburger</h1>
+  <ul>
+    <li><span>Classic Hamburger</span> <span class="price">2.50€</span></li>
+    <li><span>Panino Hamburger with Fries</span> <span class="price">3.00€</span></li>
+    <li><span>Chicken Burger with Fries</span> <span class="price">3.50€</span></li>
+    <li><span>Cheese Burger with Fries</span> <span class="price">4.00€</span></li>
+    <li><span>French Fries</span> <span class="price">2.00€</span></li>
+    <li><span>French Fries with Cheese</span> <span class="price">2.50€</span></li>
+  </ul>
+<p class="extra"><span class="note">(Extra items 0.50 – 1.00€)</span></p>
+</div>
+
+<div id="risoto" class="category-section">
+  <img src="img/risotto.jpg" alt="Breakfast photo" class="menu-image" />
+  <h1>Risotto</h1>
+  <ul>
+    <li><span>Vegetarian Risotto</span> <span class="price">4.00€</span></li>
+    <li><span>Chicken Risotto</span> <span class="price">5.00€</span></li>
+    <li><span>Beef Risotto</span> <span class="price">6.00€</span></li>
+  </ul>
+<p class="extra"><span class="note">(Extra items 0.50 – 1.00€)</span></p>
+</div>
+
+<div id="specialitet" class="category-section">
+  <img src="img/specialitetamerikan.jpg" alt="Breakfast photo" class="menu-image" />
+  <h1>American Specialties</h1>
+  <ul>
+    <li><span>American Chicken Plate with Rice or Fries</span> <span class="price">5.00€</span></li>
+    <li><span>American Beef Plate with Rice or Fries</span> <span class="price">6.00€</span></li>
+  </ul>
+<p class="extra"><span class="note">(Extra items 0.50 – 1.00€)</span></p>
+</div>
+
+
+<div id="grill" class="category-section">
+  <img src="img/grill.jpg" alt="Breakfast photo" class="menu-image" />
+  <h1>Grill</h1>
+  <ul>
+    <li><span>Homemade Sujuk</span> <span class="price">4.00€</span></li>
+    <li><span>Baked Meatballs</span> <span class="price">4.00€</span></li>
+    <li><span>Stuffed Burger with Rice or Fries</span> <span class="price">4.00€</span></li>
+    <li><span>Chicken Casserole</span> <span class="price">5.00€</span></li>
+    <li><span>Beef Casserole</span> <span class="price">7.00€</span></li>
+    <li><span>Beef with Rice or Fries and Mushroom Sauce</span> <span class="price">7.00€</span></li>
+    <li><span>Mixed Meat Combo with Mushroom Sauce, Rice or Fries <br>(Chicken Fillet, Stuffed Burger, Beef)</span> <span class="price">7.50€</span></li>
+  </ul>
+<p class="extra"><span class="note">(Extra items 0.50 – 1.00€)</span></p>
+</div>
+
+<div id="filepule" class="category-section">
+  <img src="img/filetopule.jpg" alt="Breakfast photo" class="menu-image" />
+  <h1>Chicken Fillet</h1>
+  <ul>
+    <li><span>Chicken Fillet with Mushroom Sauce, served with Rice or Fries</span> <span class="price">5.00€</span></li>
+    <li><span>Chicken Fillet with Mushroom Sauce and Salad, served with Rice or Fries</span> <span class="price">5.50€</span></li>
+    <li><span>Mexican Chicken Fillet, served with Rice or Fries</span> <span class="price">5.00€</span></li>
+    <li><span>Mexican Chicken Fillet with Salad, served with Rice or Fries</span> <span class="price">5.50€</span></li>
+    <li><span>Crispy Chicken Fillet with Fries</span> <span class="price">6.00€</span></li>
+  </ul>
+<p class="extra"><span class="note">(Extra items 0.50 – 1.00€)</span></p>
+</div>
+
+<div id="pasta" class="category-section">
+  <img src="img/pasta.jpg" alt="Breakfast photo" class="menu-image" />
+  <h1>Pasta</h1>
+  <ul>
+    <li><span>Arrabiata Pasta</span> <span class="price">4.00€</span></li>
+    <li><span>Napoletana Pasta</span> <span class="price">4.00€</span></li>
+    <li><span>Carbonara Pasta</span> <span class="price">4.00€</span></li>
+    <li><span>Mamma Rosa Pasta</span> <span class="price">5.00€</span></li>
+    <li><span>Bolognese Pasta</span> <span class="price">4.50€</span></li>
+    <li><span>AlForno Pasta</span> <span class="price">6.00€</span></li>
+  </ul>
+<p class="extra"><span class="note">(Extra items 0.50 – 1.00€)</span></p>
+</div>
+
+<div id="pizza" class="category-section">
+  <img src="img/pizza.jpg" alt="Pizza photo" class="menu-image" />
+  <h1>Pizza</h1>
+  <ul class="pizza-list">
+    <li>
+      <span>Margherita</span><br>
+      <span class="price">S: 3.00€ | M: 4.00€ | L: 5.00€</span>
+    </li>
+    <li>
+      <span>Ham</span><br>
+      <span class="price">S: 3.00€ | M: 4.50€ | L: 6.50€</span>
+    </li>
+    <li>
+      <span>Panino</span><br>
+      <span class="price">S: 3.00€ | M: 4.50€ | L: 6.50€</span>
+    </li>
+    <li>
+      <span>Mexican</span><br>
+      <span class="price">S: 3.00€ | M: 4.50€ | L: 6.50€</span>
+    </li>
+    <li>
+      <span>Tuna</span><br>
+      <span class="price">S: 3.00€ | M: 4.50€ | L: 6.50€</span>
+    </li>
+    <li>
+      <span>Vegetarian</span><br>
+      <span class="price">S: 3.00€ | M: 4.50€ | L: 6.50€</span>
+    </li>  
+    <li>
+      <span>4 Cheese</span><br>
+      <span class="price">S: 3.00€ | M: 4.50€ | L: 6.50€</span>
+    </li>  
+    <li>
+      <span>4 Seasons</span><br>
+      <span class="price">S: 3.50€ | M: 5.00€ | L: 7.00€</span>
+    </li>
+    <li>
+      <span>Mushroom</span><br>
+      <span class="price">S: 3.00€ | M: 4.50€ | L: 6.50€</span>
+    </li>
+    <li><span>Family Pizza (50cm)</span> <span class="price">15.00€</span></li>
+  </ul>
+<p class="extra"><span class="note">(Extra items 0.50 – 1.00€)</span></p>
+</div>
+
+
+<div id="ngrohta" class="category-section">
+  <h1>Hot Drinks</h1>
+  <ul>
+    <li><span>Espresso</span> <span class="price">1.00€</span></li>
+    <li><span>Small Macchiato</span> <span class="price">1.00€</span></li>
+    <li><span>Large Macchiato</span> <span class="price">1.00€</span></li>
+    <li><span>Pa Plumb</span> <span class="price">1.00€</span></li>
+    <li><span>Nescafe Classic</span> <span class="price">1.00€</span></li>
+    <li><span>Nescafe Vanilla</span> <span class="price">1.00€</span></li>
+    <li><span>Bambi</span> <span class="price">1.00€</span></li>
+    <li><span>Filter Tea</span> <span class="price">1.00€</span></li>
+    <li><span>Caffe Latte</span> <span class="price">1.50€</span></li>
+  </ul>
+</div>
+
+<div id="freskuse" class="category-section">
+  <h1>Cold Drinks</h1>
+  <ul>
+    <li><span>Coca Cola</span> <span class="price">1.50€</span></li>
+    <li><span>Fanta Orange</span> <span class="price">1.50€</span></li>
+    <li><span>Fanta Exotic</span> <span class="price">1.50€</span></li>
+    <li><span>Schweppes</span> <span class="price">1.50€</span></li>
+    <li><span>Sprite</span> <span class="price">1.50€</span></li>
+    <li><span>Ice Tea</span> <span class="price">1.50€</span></li>
+    <li><span>Red Bull</span> <span class="price">2.50€</span></li>
+    <li><span>Fruit Juices</span> <span class="price">1.50€</span></li>
+    <li><span>Lemonade</span> <span class="price">1.50€</span></li>
+    <li><span>Iced Coffee</span> <span class="price">1.50€</span></li>
+    <li><span>Natural Water</span> <span class="price">1.00€</span></li>
+    <li><span>Mineral Water</span> <span class="price">1.20€</span></li>
+  </ul>
+</div>
+
+
+<script>
+    function toggleCategory(category) {
+      const allSections = document.querySelectorAll('.category-section');
+      const allButtons = document.querySelectorAll('.category-buttons button');
+
+      allSections.forEach(section => {
+        section.style.display = section.id === category ? 'block' : 'none';
+      });
+
+      allButtons.forEach(btn => {
+        btn.classList.remove('active');
+        if (btn.getAttribute('onclick').includes(category)) {
+          btn.classList.add('active');
+        }
+      });
+    }
+
+    window.onload = function () {
+      toggleCategory('mengjesi');
+    };
+  </script>
+
+</body>
+</html>
